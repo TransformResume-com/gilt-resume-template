@@ -10,6 +10,14 @@
 
 A one-page resume with a photo for fresh MBA and PGDM graduates. A "Snapshot" line with the entrance-exam percentile, work experience and graduation year sits under the name, with a small square photo at the top right. Education comes first as a clean table, followed by academic achievements, internship and work experience, live projects, positions of responsibility, certifications and skills. Serif headings, sans body text, a saffron-gold hairline.
 
+## Who this is for
+
+A one-page resume with a photo for fresh MBA and PGDM graduates.
+
+## Keywords
+
+Gilt resume template, Gilt resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
